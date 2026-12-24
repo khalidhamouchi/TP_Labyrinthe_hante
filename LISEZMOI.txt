@@ -1,0 +1,13 @@
+TP Le Labyrinthe hanté — Dijkstra et A*
+=======================================
+
+Installation : Python 3.8+ puis   pip install pygame
+
+Vous ne modifiez QUE algos.py.
+
+  python tests_algos.py              vérifier vos fonctions
+  python jeu.py                      jouer (carte manoir)
+  python jeu.py cartes/marais.txt    jouer sur l'autre carte
+  python course.py                   banc d'essai (partie 4)
+
+Touches du jeu : flèches/ZQSD, E explorations, C course, H poids de A*, P pause, R rejouer, Échap.
